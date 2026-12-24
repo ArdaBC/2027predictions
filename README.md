@@ -21,7 +21,7 @@ There will be a leak from Anthropic or OpenAI about model size and specification
 The US government blocks more models like they did to Fable, I expect certain models to be completely inaccessible. Furthermore, we might not even get certain releases (this will probably be labs' own decision). I think model 7 will be released, but I am doubtful about some of the next releases like model 11 etc. (I am giving a number here purely so that I can check this next year and see how far off I was, focus on my broader idea)
 # 3. China
 ## 8. DeepSeek and Huawei
-DeepSeek V5 will be mainly trained on Ascend GPUs, but Huawei probably misses its mark of 2 million Ascend units in 2027 (by how much, I don’t know, probably by 0.5M?)
+DeepSeek V5 will be mainly trained on Ascend chips, but Huawei probably misses its mark of 2 million Ascend units in 2027 (by how much, I don’t know, probably by 0.5M?)
 ## 9. Fable-level at home
 We’ll see a Fable 5.2-level model release from either Qwen or DeepSeek that you can run at home, provided you have a sufficiently expensive setup. I think any point after this is when DeepSeek will stop making their models open source
 ## 10. Closing up
